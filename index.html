@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Fang Li is a Ph.D. student at Beihang University working on visual generation, image segmentation and layering, and surgical and medical vision.">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Fang Li · Academic Homepage">
+  <meta property="og:description" content="Research in visual generation, visual understanding, and medical computer vision.">
+  <title>Fang Li · Academic Homepage</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#top">Homepage</a>
+      <nav aria-label="Main navigation">
+        <a href="#about-me">About Me</a>
+        <a href="#education">Education</a>
+        <a href="#experience">Experience</a>
+        <a href="#publications">Publications</a>
+        <a href="#achievements">Achievements</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap academic-layout">
+    <aside class="profile" aria-label="Fang Li’s profile">
+      <img class="profile-photo" src="images/profile.jpg" width="361" height="464" alt="Fang Li">
+      <h1>Fang Li <span lang="zh-Hans">李放</span></h1>
+      <p>Ph.D. Student, Beihang University</p>
+      <ul class="profile-links">
+        <li><span aria-hidden="true">⌖</span> Beijing, China</li>
+        <li><span aria-hidden="true">✉</span> <a href="mailto:neesky@buaa.edu.cn">Email</a></li>
+        <li><span aria-hidden="true">↗</span> <a href="https://github.com/Neesky">GitHub</a></li>
+      </ul>
+    </aside>
+    <main id="main">
+    <section id="about-me" class="section" aria-labelledby="about-title">
+      <h2 id="about-title">About Me</h2>
+      <p>I am a Ph.D. student in Computer Science and Technology at <a href="https://ev.buaa.edu.cn/">Beihang University</a>, where I transitioned to the doctoral program after my master’s studies. I completed my undergraduate studies at Chongqing University.</p>
+      <p>My research connects visual understanding and generation through structure. I am interested in:</p>
+      <ul>
+        <li><strong>Visual generation and efficient inference:</strong> coarse-to-fine flow matching and faster sampling for image and video diffusion.</li>
+        <li><strong>Image segmentation and layering:</strong> reliable mask prediction and decomposition of natural photos into editable layers.</li>
+        <li><strong>Surgical video and medical imaging:</strong> recognizing instrument–action–target interactions and preserving anatomy in image synthesis and restoration.</li>
+      </ul>
+      <p>For research discussions or collaboration, feel free to reach me at <a href="mailto:neesky@buaa.edu.cn">neesky@buaa.edu.cn</a>.</p>
+    </section>
+
+    <section id="education" class="section" aria-labelledby="education-title">
+      <h2 id="education-title"><span aria-hidden="true">📖</span> Education</h2>
+      <ul class="education-list">
+        <li><em>2025–Present</em>, <strong>Beihang University</strong><br>Ph.D. studies in Computer Science and Technology</li>
+        <li><em>2023–2025</em>, <strong>Beihang University</strong><br>Master’s studies in Computer Science and Technology</li>
+        <li><em>2019–2023</em>, <strong>Chongqing University</strong><br>Bachelor’s studies in Computer Science and Technology</li>
+      </ul>
+    </section>
+
+    <section id="experience" class="section" aria-labelledby="experience-title">
+      <h2 id="experience-title"><span aria-hidden="true">💻</span> Research Experience</h2>
+      <ul>
+        <li><strong>Research Intern, ByteDance / TikTok</strong>, <em>Oct 2026–Present</em></li>
+        <li><strong>Research Intern, JD.com</strong>, <em>Mar–Sep 2026</em>
+          <ul>
+            <li>Worked on natural image layering, pixel-space generative modeling, and image segmentation.</li>
+            <li>Projects: <a href="#liwi">LiWi</a>, <a href="#egfm">Energy-Guided Flow Matching</a>, and <a href="#ifan">iFAN</a>.</li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+
+    <section id="publications" class="section" aria-labelledby="publications-title">
+      <h2 id="publications-title"><span aria-hidden="true">📝</span> Selected Publications</h2>
+      <p class="section-note">* Equal contribution.</p>
+      <div class="papers">
+        <article id="race" class="paper">
+          <div class="paper-meta"><span class="badge accepted">ICLR · Accepted</span><a class="paper-figure" href="images/race.png" aria-label="View RACE Figure 2 at full size"><img src="images/race.png" width="1201" height="370" alt="RACE overview: cache refresh anchors velocity extrapolation and corrects accumulated sampling error." loading="lazy"></a></div>
+          <div class="paper-content">
+            <h3><a href="https://arxiv.org/abs/2612.21869">RACE: Refresh-Anchored Cache for Diffusion Acceleration</a></h3>
+            <p class="authors">Yu He, Haoyang Tong, <strong>Fang Li</strong>, Lichen Ma, Luohang Liu, Jingling Fu, Zhen Chen, Jinbao Xue, Ke Zhang, Junshi Huang</p>
+            <p class="paper-summary">Accelerates diffusion sampling without retraining by extrapolating velocities between cache refreshes and correcting accumulated drift at refresh steps.</p>
+            <div class="paper-links"><a href="https://arxiv.org/abs/2612.21869">Paper</a><a href="https://github.com/ysng123/RACE">Code</a></div>
+          </div>
+        </article>
+        <article id="egfm" class="paper">
+          <div class="paper-meta"><span class="badge accepted">CVPR · Accepted</span><a class="paper-figure" href="images/egfm.png" aria-label="View Energy-Guided Flow Matching Figure 2 at full size"><img src="images/egfm.png" width="1201" height="442" alt="EG-FM overview: estimate a sample-adaptive frequency response and train on a moving spectral endpoint." loading="lazy"></a></div>
+          <div class="paper-content">
+            <h3><a href="https://arxiv.org/abs/2608.05811">Energy-Guided Flow Matching</a></h3>
+            <p class="authors">Haoyang Tong*, Yu He*, <strong>Fang Li</strong>, Lichen Ma, Jingling Fu, Dong Chen, Zhen Chen, Junshi Huang, Jie Cao</p>
+            <p class="paper-summary">Uses a moving target to teach pixel-space flow matching to build global structure first and recover fine detail gradually.</p>
+            <div class="paper-links"><a href="https://arxiv.org/abs/2608.05811">Paper</a><a href="https://github.com/ysng123/EG-FM">Code</a></div>
+          </div>
+        </article>
+        <article id="trcorsurg" class="paper">
+          <div class="paper-meta"><span class="badge accepted">CVPR 2026</span><a class="paper-figure" href="images/trcorsurg.png" aria-label="View TRCoRSurg Figure 2 at full size"><img src="images/trcorsurg.png" width="1201" height="430" alt="TRCoRSurg framework: multi-scale encoding, semantic and relational modeling, and temporal fusion for surgical triplet prediction." loading="lazy"></a></div>
+          <div class="paper-content">
+            <h3><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Li_TRCoRSurg_Temporal-Relational_Co-Reasoning_for_Surgical_Video_Triplet_Recognition_CVPR_2026_paper.html">TRCoRSurg: Temporal-Relational Co-Reasoning for Surgical Video Triplet Recognition</a></h3>
+            <p class="authors"><strong>Fang Li*</strong>, Shihao Zou*, Weixin Si, Yang Gao, Shuai Li, Aimin Hao</p>
+            <p class="paper-summary">Uses spatial cues, label relationships, and temporal context to recognize which instrument performs which action on which target.</p>
+            <div class="paper-links"><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Li_TRCoRSurg_Temporal-Relational_Co-Reasoning_for_Surgical_Video_Triplet_Recognition_CVPR_2026_paper.html">Paper</a><a href="https://github.com/Neesky/TRCoRSurg">Code</a></div>
+          </div>
+        </article>
+        <article id="ifan" class="paper">
+          <div class="paper-meta"><span class="badge">Preprint</span><a class="paper-figure" href="images/ifan.png" aria-label="View iFAN Figure 2 at full size"><img src="images/ifan.png" width="1201" height="604" alt="iFAN framework showing mask query ranking and cross-layer self-distillation." loading="lazy"></a></div>
+          <div class="paper-content">
+            <h3><a href="https://arxiv.org/abs/2608.03216">iFAN: Inference-Aware Learning for Plain Mask Transformers</a></h3>
+            <p class="authors"><strong>Fang Li*</strong>, Yu He*, Haoyang Tong, Lichen Ma, Jingling Fu, Wenxiao Fan, Tongxuan Liu, Luohang Liu, Ke Zhang, Junshi Huang</p>
+            <p class="paper-summary">Aligns query rankings with mask quality and distills stronger intermediate predictions into the final layer, preserving efficient inference.</p>
+            <div class="paper-links"><a href="https://arxiv.org/abs/2608.03216">Paper</a><a href="https://neesky163.github.io/iFAN/">Project</a><a href="https://github.com/Neesky163/iFAN/">Code</a></div>
+          </div>
+        </article>
+        <article id="liwi" class="paper">
+          <div class="paper-meta"><span class="badge">Preprint</span><a class="paper-figure" href="images/liwi.png" aria-label="View LiWi Figure 1 at full size"><img src="images/liwi.png" width="1201" height="745" alt="LiWi’s Agent-driven Data Decomposition pipeline, from background and foreground generation to layered images." loading="lazy"></a></div>
+          <div class="paper-content">
+            <h3><a href="https://arxiv.org/abs/2605.14552">LiWi: Layering in the Wild</a></h3>
+            <p class="authors">Yu He*, <strong>Fang Li*</strong>, Haoyang Tong, Lichen Ma, Xinyuan Shan, Jingling Fu, Dong Chen, Luohang Liu, Junshi Huang, Yan Li</p>
+            <p class="paper-summary">Turns natural photos into editable layers while preserving object boundaries and lighting effects such as shadows.</p>
+            <div class="paper-links"><a href="https://arxiv.org/abs/2605.14552">Paper</a><a href="https://rassetmusty.github.io/LiWi/">Project</a></div>
+          </div>
+        </article>
+        <article id="voxstruct3d" class="paper">
+          <div class="paper-meta"><span class="badge">Preprint</span><a class="paper-figure" href="images/voxstruct3d.png" aria-label="View VoxStruct3D Figure 1 at full size"><img src="images/voxstruct3d.png" width="1201" height="525" alt="VoxStruct3D Stage II framework showing the structure and image streams and the volumetric voxel generator." loading="lazy"></a></div>
+          <div class="paper-content">
+            <h3><a href="https://arxiv.org/abs/2608.04557">VoxStruct3D: Structure-Leading Flow Matching for Voxel-Space 3D MRI Synthesis</a></h3>
+            <p class="authors"><strong>Fang Li</strong>, Yang Gao, Shihao Zou, Weixin Si, Hongyu Wu, Qing Xia, Shuai Li, Aimin Hao</p>
+            <p class="paper-summary">Synthesizes 3D MRI directly in voxel space, using compact anatomy tokens to guide generation before fine detail forms.</p>
+            <div class="paper-links"><a href="https://arxiv.org/abs/2608.04557">Paper</a><a href="https://neesky.github.io/VoxStruct3D/">Project</a><a href="https://github.com/Neesky/VoxStruct3D">Code</a></div>
+          </div>
+        </article>
+        <article id="miar" class="paper">
+          <div class="paper-meta"><span class="badge accepted">ICME 2026 · Oral</span><a class="paper-figure" href="images/miar.png" aria-label="View MIAR Figure 1 at full size"><img src="images/miar.png" width="1201" height="446" alt="MIAR overview showing multi-scale encoding, a structure-aware decoder, and hierarchical beam search." loading="lazy"></a></div>
+          <div class="paper-content">
+            <h3><a href="https://arxiv.org/abs/2609.26103">MIAR: Medical Image Super-Resolution With Autoregressive Modeling</a></h3>
+            <p class="authors"><strong>Fang Li</strong>, Yinglong Li, Hongyu Wu, Yang Gao, Minwei Zhao, Aimin Hao</p>
+            <p class="paper-summary">Restores anatomy and fine detail by predicting progressively higher-resolution representations with an autoregressive model.</p>
+            <div class="paper-links"><a href="https://arxiv.org/abs/2609.26103">Paper</a><a href="https://github.com/Neesky/MIAR">Code</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="achievements" class="section" aria-labelledby="honors-title">
+      <h2 id="honors-title"><span aria-hidden="true">🏅</span> Achievements</h2>
+      <ul class="honor-list">
+        <li><strong>China Collegiate Computing Competition for Design</strong><span>National First Prize · 2022</span></li>
+        <li><strong>ICPC Asia Yinchuan Regional</strong><span>Silver Medal · 2021</span></li>
+        <li><strong>China Collegiate Programming Contest, Mianyang</strong><span>Bronze Medal · 2021</span></li>
+        <li><strong>Academic Scholarships, Beihang University</strong><span>First Class × 2 · Second Class × 1</span></li>
+      </ul>
+    </section>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner"><span>Fang Li <span lang="zh-Hans">李放</span> · Beihang University</span><a href="#top">Back to top ↑</a></div>
+  </footer>
+</body>
+</html>
